@@ -21,7 +21,7 @@ Then open the local URL Vite prints (usually `http://localhost:5173`).
 | Case | Topic | Code | Lesson doc |
 |------|-------|------|------------|
 | 01 | JSX & components | `src/cases/Case01JsxAndComponents.jsx` | [CASE-01.md](./docs/cases/CASE-01.md) |
-| 02 | Props | planned | — |
+| 02 | Props | `src/cases/Case02Props.jsx` | [CASE-02.md](./docs/cases/CASE-02.md) |
 | 03 | State (`useState`) | planned | — |
 | 04 | Events & forms | planned | — |
 | 05 | Lists & keys | planned | — |

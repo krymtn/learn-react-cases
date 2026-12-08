@@ -1,4 +1,4 @@
-import Case01JsxAndComponents from './cases/Case01JsxAndComponents'
+import Case02Props from './cases/Case02Props'
 import './App.css'
 
 /**
@@ -14,7 +14,7 @@ function App() {
       </header>
 
       <main>
-        <Case01JsxAndComponents />
+        <Case02Props />
       </main>
     </div>
   )

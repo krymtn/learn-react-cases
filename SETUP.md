@@ -90,8 +90,8 @@ Each finished case gets a lesson brief under `docs/cases/` (goal, demo script, w
 
 | Case | Topic | Status | Lesson doc |
 |------|-------|--------|------------|
-| 01 | JSX & components | Active | [docs/cases/CASE-01.md](./docs/cases/CASE-01.md) |
-| 02 | Props | Planned | — |
+| 01 | JSX & components | Complete | [docs/cases/CASE-01.md](./docs/cases/CASE-01.md) |
+| 02 | Props | Active | [docs/cases/CASE-02.md](./docs/cases/CASE-02.md) |
 | 03 | State (`useState`) | Planned | — |
 | 04 | Events & forms | Planned | — |
 | 05 | Lists & keys | Planned | — |
@@ -100,7 +100,7 @@ Each finished case gets a lesson brief under `docs/cases/` (goal, demo script, w
 | 08 | Lifting state / simple composition | Planned | — |
 
 **What to say**
-> “The curriculum is ordered from render → data flow → interactivity → effects. We won’t jump ahead. After each case I’ll demo what changed and what concept it proves — notes live in `docs/cases/`. Case 01 (JSX & components) is active now.”
+> “The curriculum is ordered from render → data flow → interactivity → effects. We won’t jump ahead. After each case I’ll demo what changed and what concept it proves — notes live in `docs/cases/`. Case 02 (props) is active now.”
 
 ---
 
@@ -112,7 +112,8 @@ react101/
 ├── README.md                ← how to run + case index
 ├── docs/
 │   └── cases/
-│       └── CASE-01.md       ← per-case lesson + demo talking points
+│       ├── CASE-01.md       ← per-case lesson + demo talking points
+│       └── CASE-02.md
 ├── index.html
 ├── package.json
 ├── vite.config.js
@@ -122,7 +123,8 @@ react101/
     ├── App.css
     ├── index.css
     └── cases/
-        └── Case01JsxAndComponents.jsx
+        ├── Case01JsxAndComponents.jsx
+        └── Case02Props.jsx
 ```
 
 **Rules we follow**
