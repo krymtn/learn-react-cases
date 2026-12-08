@@ -46,7 +46,7 @@ index.html
    └── <div id="root">
          └── src/main.jsx   ← createRoot(...).render(<App />)
                └── src/App.jsx
-                     └── cases/Case01... (current lesson)
+                     └── cases/Case05... (current lesson)
 ```
 
 **What each file does**
@@ -91,16 +91,16 @@ Each finished case gets a lesson brief under `docs/cases/` (goal, demo script, w
 | Case | Topic | Status | Lesson doc |
 |------|-------|--------|------------|
 | 01 | JSX & components | Complete | [docs/cases/CASE-01.md](./docs/cases/CASE-01.md) |
-| 02 | Props | Active | [docs/cases/CASE-02.md](./docs/cases/CASE-02.md) |
-| 03 | State (`useState`) | Planned | — |
-| 04 | Events & forms | Planned | — |
-| 05 | Lists & keys | Planned | — |
+| 02 | Props | Complete | [docs/cases/CASE-02.md](./docs/cases/CASE-02.md) |
+| 03 | State (`useState`) | Complete | [docs/cases/CASE-03.md](./docs/cases/CASE-03.md) |
+| 04 | Events & forms | Complete | [docs/cases/CASE-04.md](./docs/cases/CASE-04.md) |
+| 05 | Lists & keys | Active | [docs/cases/CASE-05.md](./docs/cases/CASE-05.md) |
 | 06 | Conditional rendering | Planned | — |
 | 07 | Side effects (`useEffect`) | Planned | — |
 | 08 | Lifting state / simple composition | Planned | — |
 
 **What to say**
-> “The curriculum is ordered from render → data flow → interactivity → effects. We won’t jump ahead. After each case I’ll demo what changed and what concept it proves — notes live in `docs/cases/`. Case 02 (props) is active now.”
+> “The curriculum is ordered from render → data flow → interactivity → effects. We won’t jump ahead. After each case I’ll demo what changed and what concept it proves — notes live in `docs/cases/`. Case 05 (lists & keys) is active now.”
 
 ---
 
@@ -113,7 +113,10 @@ react101/
 ├── docs/
 │   └── cases/
 │       ├── CASE-01.md       ← per-case lesson + demo talking points
-│       └── CASE-02.md
+│       ├── CASE-02.md
+│       ├── CASE-03.md
+│       ├── CASE-04.md
+│       └── CASE-05.md
 ├── index.html
 ├── package.json
 ├── vite.config.js
@@ -124,7 +127,10 @@ react101/
     ├── index.css
     └── cases/
         ├── Case01JsxAndComponents.jsx
-        └── Case02Props.jsx
+        ├── Case02Props.jsx
+        ├── Case03State.jsx
+        ├── Case04EventsAndForms.jsx
+        └── Case05ListsAndKeys.jsx
 ```
 
 **Rules we follow**
@@ -180,4 +186,4 @@ Be clear with the lead so expectations stay aligned:
 
 ## 10. One-liner opener for the lead
 
-> “I set up a Vite React sandbox in `react101` so I can learn core concepts case by case in one app. Case 01 covers JSX and components; here’s how the app boots and what I’ll demo next.”
+> “I set up a Vite React sandbox in `react101` so I can learn core concepts case by case in one app. We’re through Case 05 (lists & keys); here’s how the app boots and what I’ll demo next.”

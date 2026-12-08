@@ -1,4 +1,4 @@
-import Case02Props from './cases/Case02Props'
+import Case05ListsAndKeys from './cases/Case05ListsAndKeys'
 import './App.css'
 
 /**
@@ -14,7 +14,7 @@ function App() {
       </header>
 
       <main>
-        <Case02Props />
+        <Case05ListsAndKeys />
       </main>
     </div>
   )

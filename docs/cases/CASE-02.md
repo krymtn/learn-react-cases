@@ -1,6 +1,7 @@
 # Case 02 — Props
 
-**Status:** Active  
+**Status:** Complete  
+
 
 
 **Code:** `src/cases/Case02Props.jsx`  

@@ -22,9 +22,9 @@ Then open the local URL Vite prints (usually `http://localhost:5173`).
 |------|-------|------|------------|
 | 01 | JSX & components | `src/cases/Case01JsxAndComponents.jsx` | [CASE-01.md](./docs/cases/CASE-01.md) |
 | 02 | Props | `src/cases/Case02Props.jsx` | [CASE-02.md](./docs/cases/CASE-02.md) |
-| 03 | State (`useState`) | planned | — |
-| 04 | Events & forms | planned | — |
-| 05 | Lists & keys | planned | — |
+| 03 | State (`useState`) | `src/cases/Case03State.jsx` | [CASE-03.md](./docs/cases/CASE-03.md) |
+| 04 | Events & forms | `src/cases/Case04EventsAndForms.jsx` | [CASE-04.md](./docs/cases/CASE-04.md) |
+| 05 | Lists & keys | `src/cases/Case05ListsAndKeys.jsx` | [CASE-05.md](./docs/cases/CASE-05.md) |
 | 06 | Conditional rendering | planned | — |
 | 07 | Side effects (`useEffect`) | planned | — |
 | 08 | Lifting state | planned | — |
