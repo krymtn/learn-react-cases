@@ -1,6 +1,7 @@
 # Case 12 — React Router
 
-**Status:** Active  
+**Status:** Complete  
+
 **Phase:** React 102 (intermediate)  
 **Code:** `src/cases/Case12ReactRouter.jsx`  
 **Wired in:** `src/App.jsx`  

@@ -37,7 +37,7 @@ Then open the local URL Vite prints (usually `http://localhost:5173`).
 | 10 | `useReducer` | `src/cases/Case10UseReducer.jsx` | [CASE-10.md](./docs/cases/CASE-10.md) |
 | 11 | Context | `src/cases/Case11Context.jsx` | [CASE-11.md](./docs/cases/CASE-11.md) |
 | 12 | React Router | `src/cases/Case12ReactRouter.jsx` | [CASE-12.md](./docs/cases/CASE-12.md) |
-| 13 | Data fetching + async UI | planned | — |
+| 13 | Data fetching + async UI | `src/cases/Case13DataFetching.jsx` | [CASE-13.md](./docs/cases/CASE-13.md) |
 | 14 | Refs (`useRef`) | planned | — |
 
 Active case is wired in `src/App.jsx`.

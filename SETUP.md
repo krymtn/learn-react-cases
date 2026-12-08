@@ -46,7 +46,7 @@ index.html
    └── <div id="root">
          └── src/main.jsx   ← createRoot(...).render(<App />)
                └── src/App.jsx
-                     └── cases/Case12... (current lesson)
+                     └── cases/Case13... (current lesson)
 ```
 
 **What each file does**
@@ -108,12 +108,12 @@ Each finished case gets a lesson brief under `docs/cases/` (goal, demo script, w
 | 09 | Custom hooks | Complete | [docs/cases/CASE-09.md](./docs/cases/CASE-09.md) |
 | 10 | `useReducer` | Complete | [docs/cases/CASE-10.md](./docs/cases/CASE-10.md) |
 | 11 | Context | Complete | [docs/cases/CASE-11.md](./docs/cases/CASE-11.md) |
-| 12 | React Router | Active | [docs/cases/CASE-12.md](./docs/cases/CASE-12.md) |
-| 13 | Data fetching + async UI | Planned | — |
+| 12 | React Router | Complete | [docs/cases/CASE-12.md](./docs/cases/CASE-12.md) |
+| 13 | Data fetching + async UI | Active | [docs/cases/CASE-13.md](./docs/cases/CASE-13.md) |
 | 14 | Refs (`useRef`) | Planned | — |
 
 **What to say**
-> “Phase 2 continues with React Router — the URL picks the screen, including a fake protected dashboard. Case 12 is active now.”
+> “Phase 2 continues with data fetching — loading, success, and error from `useEffect` + `fetch`. Case 13 is active now.”
 
 ---
 
@@ -126,8 +126,8 @@ learn-react-cases/
 ├── docs/
 │   └── cases/
 │       ├── CASE-01.md … CASE-08.md   ← Phase 1
-│       ├── CASE-09.md … CASE-11.md
-│       └── CASE-12.md                ← Phase 2 (active)
+│       ├── CASE-09.md … CASE-12.md
+│       └── CASE-13.md                ← Phase 2 (active)
 ├── index.html
 ├── package.json
 ├── vite.config.js
@@ -141,7 +141,8 @@ learn-react-cases/
         ├── Case09CustomHooks.jsx
         ├── Case10UseReducer.jsx
         ├── Case11Context.jsx
-        └── Case12ReactRouter.jsx
+        ├── Case12ReactRouter.jsx
+        └── Case13DataFetching.jsx
 ```
 
 **Rules we follow**
@@ -180,7 +181,7 @@ Be clear with the lead so expectations stay aligned:
 - No design-system polish — readability over visuals  
 
 **What to say**
-> “We’re still close to core React. Router is in for Case 12; fetch is next. Global stores and TypeScript come after that.”
+> “We’re still close to core React. Case 13 fetches with `useEffect`; refs are next. Global stores and TypeScript come after that.”
 
 ---
 
@@ -196,4 +197,4 @@ Be clear with the lead so expectations stay aligned:
 
 ## 10. One-liner opener for the lead
 
-> “This is `learn-react-cases` — one Vite app for React lessons by case. Phase 1 covered the basics; we’re on Case 12 (React Router) — URL-driven screens and a protected dashboard redirect.”
+> “This is `learn-react-cases` — one Vite app for React lessons by case. Phase 1 covered the basics; we’re on Case 13 (data fetching) — loading, success, and error from a real request.”
