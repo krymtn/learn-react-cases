@@ -14,7 +14,7 @@ import { useEffect, useState } from 'react'
 function DocumentTitleEffect({ title }) {
   useEffect(() => {
     const previous = document.title
-    document.title = 'React 101'
+    document.title = title
 
     return () => {
       document.title = previous

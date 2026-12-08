@@ -46,7 +46,7 @@ index.html
    └── <div id="root">
          └── src/main.jsx   ← createRoot(...).render(<App />)
                └── src/App.jsx
-                     └── cases/Case07... (current lesson)
+                     └── cases/Case08... (current lesson)
 ```
 
 **What each file does**
@@ -96,11 +96,11 @@ Each finished case gets a lesson brief under `docs/cases/` (goal, demo script, w
 | 04 | Events & forms | Complete | [docs/cases/CASE-04.md](./docs/cases/CASE-04.md) |
 | 05 | Lists & keys | Complete | [docs/cases/CASE-05.md](./docs/cases/CASE-05.md) |
 | 06 | Conditional rendering | Complete | [docs/cases/CASE-06.md](./docs/cases/CASE-06.md) |
-| 07 | Side effects (`useEffect`) | Active | [docs/cases/CASE-07.md](./docs/cases/CASE-07.md) |
-| 08 | Lifting state / simple composition | Planned | — |
+| 07 | Side effects (`useEffect`) | Complete | [docs/cases/CASE-07.md](./docs/cases/CASE-07.md) |
+| 08 | Lifting state / simple composition | Active | [docs/cases/CASE-08.md](./docs/cases/CASE-08.md) |
 
 **What to say**
-> “The curriculum is ordered from render → data flow → interactivity → effects. We won’t jump ahead. After each case I’ll demo what changed and what concept it proves — notes live in `docs/cases/`. Case 07 (`useEffect`) is active now.”
+> “The curriculum is ordered from render → data flow → interactivity → effects. We won’t jump ahead. After each case I’ll demo what changed and what concept it proves — notes live in `docs/cases/`. Case 08 (lifting state) is active now.”
 
 ---
 
@@ -118,7 +118,8 @@ react101/
 │       ├── CASE-04.md
 │       ├── CASE-05.md
 │       ├── CASE-06.md
-│       └── CASE-07.md
+│       ├── CASE-07.md
+│       └── CASE-08.md
 ├── index.html
 ├── package.json
 ├── vite.config.js
@@ -134,7 +135,8 @@ react101/
         ├── Case04EventsAndForms.jsx
         ├── Case05ListsAndKeys.jsx
         ├── Case06ConditionalRendering.jsx
-        └── Case07UseEffect.jsx
+        ├── Case07UseEffect.jsx
+        └── Case08LiftingState.jsx
 ```
 
 **Rules we follow**
@@ -190,4 +192,4 @@ Be clear with the lead so expectations stay aligned:
 
 ## 10. One-liner opener for the lead
 
-> “I set up a Vite React sandbox in `react101` so I can learn core concepts case by case in one app. We’re on Case 07 (`useEffect`); here’s how the app boots and what I’ll demo next.”
+> “I set up a Vite React sandbox in `react101` so I can learn core concepts case by case in one app. We’re on Case 08 (lifting state) — the last planned basics case; here’s how shared state between siblings works.”

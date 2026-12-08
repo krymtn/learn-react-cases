@@ -1,4 +1,4 @@
-import Case07UseEffect from './cases/Case07UseEffect'
+import Case08LiftingState from './cases/Case08LiftingState'
 import './App.css'
 
 /**
@@ -14,7 +14,7 @@ function App() {
       </header>
 
       <main>
-        <Case07UseEffect />
+        <Case08LiftingState />
       </main>
     </div>
   )

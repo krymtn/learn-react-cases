@@ -1,6 +1,7 @@
 # Case 07 — Side effects (`useEffect`)
 
-**Status:** Active  
+**Status:** Complete  
+
 **Code:** `src/cases/Case07UseEffect.jsx`  
 **Wired in:** `src/App.jsx`  
 **Builds on:** [Case 06 — Conditional Rendering](./CASE-06.md)
