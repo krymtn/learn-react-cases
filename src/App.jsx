@@ -1,4 +1,4 @@
-import Case10UseReducer from './cases/Case10UseReducer'
+import Case11Context from './cases/Case11Context'
 import './App.css'
 
 /**
@@ -14,7 +14,7 @@ function App() {
       </header>
 
       <main>
-        <Case10UseReducer />
+        <Case11Context />
       </main>
     </div>
   )

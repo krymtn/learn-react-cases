@@ -1,6 +1,7 @@
 # Case 10 — `useReducer`
 
-**Status:** Active  
+**Status:** Complete  
+
 **Phase:** React 102 (intermediate)  
 **Code:** `src/cases/Case10UseReducer.jsx`  
 **Wired in:** `src/App.jsx`  

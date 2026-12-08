@@ -188,3 +188,58 @@ main {
   color: var(--text);
   font-style: italic;
 }
+
+/* Case 11 — Context drives data-theme; CSS swaps the palette (scoped panel) */
+.theme-scope {
+  border-radius: 8px;
+  padding: 0.15rem;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.theme-scope[data-theme='light'] {
+  --text: #4a5568;
+  --text-h: #1a202c;
+  --bg: #edf2f7;
+  --border: #cbd5e0;
+  --code-bg: #e2e8f0;
+  --accent: #2b6cb0;
+  --social-bg: #ffffff;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.theme-scope[data-theme='dark'] {
+  --text: #a0aec0;
+  --text-h: #f7fafc;
+  --bg: #1a202c;
+  --border: #4a5568;
+  --code-bg: #2d3748;
+  --accent: #63b3ed;
+  --social-bg: #2d3748;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.theme-scope .topic {
+  background: var(--social-bg);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.theme-scope .topic h3,
+.theme-scope .topic strong {
+  color: var(--text-h);
+}
+
+.theme-scope .case-actions button {
+  background: var(--bg);
+  border-color: var(--border);
+  color: var(--text-h);
+}
+
+.theme-scope .case-actions button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}

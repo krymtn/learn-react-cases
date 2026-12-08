@@ -46,7 +46,7 @@ index.html
    └── <div id="root">
          └── src/main.jsx   ← createRoot(...).render(<App />)
                └── src/App.jsx
-                     └── cases/Case10... (current lesson)
+                     └── cases/Case11... (current lesson)
 ```
 
 **What each file does**
@@ -106,14 +106,14 @@ Each finished case gets a lesson brief under `docs/cases/` (goal, demo script, w
 | Case | Topic | Status | Lesson doc |
 |------|-------|--------|------------|
 | 09 | Custom hooks | Complete | [docs/cases/CASE-09.md](./docs/cases/CASE-09.md) |
-| 10 | `useReducer` | Active | [docs/cases/CASE-10.md](./docs/cases/CASE-10.md) |
-| 11 | Context | Planned | — |
+| 10 | `useReducer` | Complete | [docs/cases/CASE-10.md](./docs/cases/CASE-10.md) |
+| 11 | Context | Active | [docs/cases/CASE-11.md](./docs/cases/CASE-11.md) |
 | 12 | React Router | Planned | — |
 | 13 | Data fetching + async UI | Planned | — |
 | 14 | Refs (`useRef`) | Planned | — |
 
 **What to say**
-> “Phase 2 continues with `useReducer` — action-based updates and status machines. Case 10 is active now.”
+> “Phase 2 continues with Context — shared theme/auth without prop drilling. Case 11 is active now.”
 
 ---
 
@@ -126,8 +126,8 @@ learn-react-cases/
 ├── docs/
 │   └── cases/
 │       ├── CASE-01.md … CASE-08.md   ← Phase 1
-│       ├── CASE-09.md
-│       └── CASE-10.md                ← Phase 2 (active)
+│       ├── CASE-09.md … CASE-10.md
+│       └── CASE-11.md                ← Phase 2 (active)
 ├── index.html
 ├── package.json
 ├── vite.config.js
@@ -139,7 +139,8 @@ learn-react-cases/
     └── cases/
         ├── Case01…Case08…   ← Phase 1 (reference)
         ├── Case09CustomHooks.jsx
-        └── Case10UseReducer.jsx
+        ├── Case10UseReducer.jsx
+        └── Case11Context.jsx
 ```
 
 **Rules we follow**
@@ -194,4 +195,4 @@ Be clear with the lead so expectations stay aligned:
 
 ## 10. One-liner opener for the lead
 
-> “This is `learn-react-cases` — one Vite app for React lessons by case. Phase 1 covered the basics; we’re on Case 10 (`useReducer`) — actions and a fake-login status machine.”
+> “This is `learn-react-cases` — one Vite app for React lessons by case. Phase 1 covered the basics; we’re on Case 11 (Context) — shared theme and auth without prop drilling.”
