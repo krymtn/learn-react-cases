@@ -9,14 +9,14 @@
  */
 
 function Greeting() {
-  const name = 'React learner Koray Metin'
+  const name = 'React learner'
   return <p className="case-lead">Hello, {name}.</p>
 }
 
 function TopicCard({ title, detail }) {
   return (
     <article className="topic">
-      <h2>{title}</h2>
+      <h3>{title}</h3>
       <p>{detail}</p>
     </article>
   )

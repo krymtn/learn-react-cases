@@ -1,6 +1,7 @@
 # Case 01 — JSX & Components
 
-**Status:** Active  
+**Status:** Complete  
+
 
 
 **Code:** `src/cases/Case01JsxAndComponents.jsx`  
