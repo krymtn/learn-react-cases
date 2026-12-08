@@ -1,4 +1,4 @@
-import Case11Context from './cases/Case11Context'
+import Case12ReactRouter from './cases/Case12ReactRouter'
 import './App.css'
 
 /**
@@ -14,7 +14,7 @@ function App() {
       </header>
 
       <main>
-        <Case11Context />
+        <Case12ReactRouter />
       </main>
     </div>
   )

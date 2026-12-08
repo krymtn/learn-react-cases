@@ -243,3 +243,28 @@ main {
   border-color: var(--accent);
   color: var(--accent);
 }
+
+/* Case 12 — route nav */
+.case-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin: 0 0 1rem;
+}
+
+.case-nav a,
+.case-actions a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.case-nav a.active {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.case-nav a:hover,
+.case-actions a:hover {
+  color: var(--accent);
+}

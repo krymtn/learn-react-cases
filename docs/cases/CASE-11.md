@@ -1,6 +1,7 @@
 # Case 11 — Context
 
-**Status:** Active  
+**Status:** Complete  
+
 **Phase:** React 102 (intermediate)  
 **Code:** `src/cases/Case11Context.jsx`  
 **Wired in:** `src/App.jsx`  
