@@ -1,6 +1,6 @@
-# react101
+# learn-react-cases
 
-Single React app for learning basics **case by case**.
+Single React app for learning **case by case** — basics (101) then intermediate (102).
 
 ## Start
 
@@ -16,7 +16,7 @@ Then open the local URL Vite prints (usually `http://localhost:5173`).
 - **[SETUP.md](./SETUP.md)** — project briefing for a lead engineer (why Vite, boot chain, plan, out of scope).
 - **[docs/cases/](./docs/cases/)** — per-case lesson notes (goal, demo script, what to say).
 
-## Cases
+## Phase 1 — React 101 (basics)
 
 | Case | Topic | Code | Lesson doc |
 |------|-------|------|------------|
@@ -28,5 +28,16 @@ Then open the local URL Vite prints (usually `http://localhost:5173`).
 | 06 | Conditional rendering | `src/cases/Case06ConditionalRendering.jsx` | [CASE-06.md](./docs/cases/CASE-06.md) |
 | 07 | Side effects (`useEffect`) | `src/cases/Case07UseEffect.jsx` | [CASE-07.md](./docs/cases/CASE-07.md) |
 | 08 | Lifting state | `src/cases/Case08LiftingState.jsx` | [CASE-08.md](./docs/cases/CASE-08.md) |
+
+## Phase 2 — React 102 (intermediate)
+
+| Case | Topic | Code | Lesson doc |
+|------|-------|------|------------|
+| 09 | Custom hooks | `src/cases/Case09CustomHooks.jsx` | [CASE-09.md](./docs/cases/CASE-09.md) |
+| 10 | `useReducer` | planned | — |
+| 11 | Context | planned | — |
+| 12 | React Router | planned | — |
+| 13 | Data fetching + async UI | planned | — |
+| 14 | Refs (`useRef`) | planned | — |
 
 Active case is wired in `src/App.jsx`.

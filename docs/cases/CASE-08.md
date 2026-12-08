@@ -1,6 +1,7 @@
 # Case 08 — Lifting state
 
-**Status:** Active  
+**Status:** Complete  
+
 **Code:** `src/cases/Case08LiftingState.jsx`  
 **Wired in:** `src/App.jsx`  
 **Builds on:** [Case 07 — useEffect](./CASE-07.md)

@@ -1,4 +1,4 @@
-# React 101 — Setup & Talking Points for Lead Engineer
+# learn-react-cases — Setup & Talking Points for Lead Engineer
 
 Use this doc when explaining the project to a lead engineer.  
 Each section has: **what we did**, **why**, and **what to say**.
@@ -8,10 +8,10 @@ Each section has: **what we did**, **why**, and **what to say**.
 ## 1. Goal of this repo
 
 **What we did**  
-Created a single React app (`react101`) where we learn fundamentals case by case in one running application.
+Created a single React app (`learn-react-cases`) where we learn React **case by case** in one running application — Phase 1 (basics) then Phase 2 (intermediate).
 
 **Why**  
-One app keeps context. We can see how concepts connect (components → state → effects → lists) instead of jumping between disconnected demos.
+One app keeps context. Concepts connect (components → state → effects → shared state → custom hooks → …) instead of jumping between disconnected demos.
 
 **What to say**
 > “We’re not shipping a product yet. This is a learning sandbox. Each case is a focused lesson inside the same Vite + React app, so I can practice and demo progress without resetting the project every time.”
@@ -46,7 +46,7 @@ index.html
    └── <div id="root">
          └── src/main.jsx   ← createRoot(...).render(<App />)
                └── src/App.jsx
-                     └── cases/Case08... (current lesson)
+                     └── cases/Case09... (current lesson)
 ```
 
 **What each file does**
@@ -88,6 +88,8 @@ We advance one case at a time. Only one case is “active” in the UI; previous
 
 Each finished case gets a lesson brief under `docs/cases/` (goal, demo script, what to say).
 
+### Phase 1 — React 101 (basics)
+
 | Case | Topic | Status | Lesson doc |
 |------|-------|--------|------------|
 | 01 | JSX & components | Complete | [docs/cases/CASE-01.md](./docs/cases/CASE-01.md) |
@@ -97,29 +99,34 @@ Each finished case gets a lesson brief under `docs/cases/` (goal, demo script, w
 | 05 | Lists & keys | Complete | [docs/cases/CASE-05.md](./docs/cases/CASE-05.md) |
 | 06 | Conditional rendering | Complete | [docs/cases/CASE-06.md](./docs/cases/CASE-06.md) |
 | 07 | Side effects (`useEffect`) | Complete | [docs/cases/CASE-07.md](./docs/cases/CASE-07.md) |
-| 08 | Lifting state / simple composition | Active | [docs/cases/CASE-08.md](./docs/cases/CASE-08.md) |
+| 08 | Lifting state / simple composition | Complete | [docs/cases/CASE-08.md](./docs/cases/CASE-08.md) |
+
+### Phase 2 — React 102 (intermediate)
+
+| Case | Topic | Status | Lesson doc |
+|------|-------|--------|------------|
+| 09 | Custom hooks | Active | [docs/cases/CASE-09.md](./docs/cases/CASE-09.md) |
+| 10 | `useReducer` | Planned | — |
+| 11 | Context | Planned | — |
+| 12 | React Router | Planned | — |
+| 13 | Data fetching + async UI | Planned | — |
+| 14 | Refs (`useRef`) | Planned | — |
 
 **What to say**
-> “The curriculum is ordered from render → data flow → interactivity → effects. We won’t jump ahead. After each case I’ll demo what changed and what concept it proves — notes live in `docs/cases/`. Case 08 (lifting state) is active now.”
+> “Phase 1 covered render → data flow → interactivity → effects → shared state. Phase 2 starts with custom hooks — packaging reusable stateful logic. Case 09 is active now.”
 
 ---
 
 ## 6. Folder conventions (keep it tidy)
 
 ```
-react101/
+learn-react-cases/
 ├── SETUP.md                 ← project briefing for lead reviews
 ├── README.md                ← how to run + case index
 ├── docs/
 │   └── cases/
-│       ├── CASE-01.md       ← per-case lesson + demo talking points
-│       ├── CASE-02.md
-│       ├── CASE-03.md
-│       ├── CASE-04.md
-│       ├── CASE-05.md
-│       ├── CASE-06.md
-│       ├── CASE-07.md
-│       └── CASE-08.md
+│       ├── CASE-01.md … CASE-08.md   ← Phase 1
+│       └── CASE-09.md                ← Phase 2 (active)
 ├── index.html
 ├── package.json
 ├── vite.config.js
@@ -129,14 +136,8 @@ react101/
     ├── App.css
     ├── index.css
     └── cases/
-        ├── Case01JsxAndComponents.jsx
-        ├── Case02Props.jsx
-        ├── Case03State.jsx
-        ├── Case04EventsAndForms.jsx
-        ├── Case05ListsAndKeys.jsx
-        ├── Case06ConditionalRendering.jsx
-        ├── Case07UseEffect.jsx
-        └── Case08LiftingState.jsx
+        ├── Case01…Case08…   ← Phase 1 (reference)
+        └── Case09CustomHooks.jsx
 ```
 
 **Rules we follow**
@@ -169,14 +170,13 @@ react101/
 
 Be clear with the lead so expectations stay aligned:
 
-- No backend / API yet  
-- No routing library until we need multi-page UX  
-- No state management library (Redux, Zustand, etc.)  
-- No TypeScript until basics click  
+- No real backend (stubs / public APIs when we fetch)  
+- No Redux / Zustand until Context + reducer patterns are clear  
+- No TypeScript until intermediate patterns click  
 - No design-system polish — readability over visuals  
 
 **What to say**
-> “We’re intentionally staying close to core React. Once the fundamentals are solid, we can map these patterns onto our production stack.”
+> “We’re still close to core React. Router and fetch land in later 102 cases; global stores and TypeScript come after that.”
 
 ---
 
@@ -192,4 +192,4 @@ Be clear with the lead so expectations stay aligned:
 
 ## 10. One-liner opener for the lead
 
-> “I set up a Vite React sandbox in `react101` so I can learn core concepts case by case in one app. We’re on Case 08 (lifting state) — the last planned basics case; here’s how shared state between siblings works.”
+> “This is `learn-react-cases` — one Vite app for React lessons by case. Phase 1 (Cases 01–08) covered the basics; we’re on Case 09 (custom hooks), the start of the intermediate phase.”

@@ -1,4 +1,4 @@
-import Case08LiftingState from './cases/Case08LiftingState'
+import Case09CustomHooks from './cases/Case09CustomHooks'
 import './App.css'
 
 /**
@@ -9,12 +9,12 @@ function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <p className="brand">react101</p>
-        <p className="tagline">Learn React basics, one case at a time</p>
+        <p className="brand">learn-react-cases</p>
+        <p className="tagline">React 102 — intermediate, one case at a time</p>
       </header>
 
       <main>
-        <Case08LiftingState />
+        <Case09CustomHooks />
       </main>
     </div>
   )
