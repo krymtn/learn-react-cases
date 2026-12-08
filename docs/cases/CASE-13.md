@@ -1,6 +1,7 @@
 # Case 13 — Data fetching + async UI
 
-**Status:** Active  
+**Status:** Complete  
+
 **Phase:** React 102 (intermediate)  
 **Code:** `src/cases/Case13DataFetching.jsx`  
 **Wired in:** `src/App.jsx`  

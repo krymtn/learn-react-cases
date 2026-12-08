@@ -1,4 +1,4 @@
-import Case13DataFetching from './cases/Case13DataFetching'
+import Case14UseRef from './cases/Case14UseRef'
 import './App.css'
 
 /**
@@ -14,7 +14,7 @@ function App() {
       </header>
 
       <main>
-        <Case13DataFetching />
+        <Case14UseRef />
       </main>
     </div>
   )
