@@ -1,4 +1,4 @@
-import Case06ConditionalRendering from './cases/Case06ConditionalRendering'
+import Case07UseEffect from './cases/Case07UseEffect'
 import './App.css'
 
 /**
@@ -14,7 +14,7 @@ function App() {
       </header>
 
       <main>
-        <Case06ConditionalRendering />
+        <Case07UseEffect />
       </main>
     </div>
   )

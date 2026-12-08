@@ -1,6 +1,7 @@
 # Case 06 — Conditional Rendering
 
-**Status:** Active  
+**Status:** Complete  
+
 **Code:** `src/cases/Case06ConditionalRendering.jsx`  
 **Wired in:** `src/App.jsx`  
 **Builds on:** [Case 05 — Lists & Keys](./CASE-05.md)
