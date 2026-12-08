@@ -1,4 +1,4 @@
-import Case09CustomHooks from './cases/Case09CustomHooks'
+import Case10UseReducer from './cases/Case10UseReducer'
 import './App.css'
 
 /**
@@ -14,7 +14,7 @@ function App() {
       </header>
 
       <main>
-        <Case09CustomHooks />
+        <Case10UseReducer />
       </main>
     </div>
   )

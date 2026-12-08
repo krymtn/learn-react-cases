@@ -1,6 +1,7 @@
 # Case 09 — Custom hooks
 
-**Status:** Active  
+**Status:** Complete  
+
 **Phase:** React 102 (intermediate)  
 **Code:** `src/cases/Case09CustomHooks.jsx`  
 **Wired in:** `src/App.jsx`  
