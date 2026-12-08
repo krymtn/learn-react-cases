@@ -1,0 +1,180 @@
+.app {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.app-header {
+  padding: 1.5rem 1.25rem 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-h);
+}
+
+.tagline {
+  margin: 0.35rem 0 0;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+main {
+  flex: 1;
+  padding: 1.5rem 1.25rem 2.5rem;
+}
+
+.case-label {
+  margin: 0 0 0.35rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.case h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.75rem;
+}
+
+.case-lead {
+  margin: 0 0 1.5rem;
+  font-size: 1.05rem;
+  color: var(--text-h);
+}
+
+.topic-list {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.topic {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--social-bg);
+}
+
+.topic h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1rem;
+  color: var(--text-h);
+}
+
+.topic p {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+.case-note {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.case-note code {
+  font-size: 0.82rem;
+}
+
+.case-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.case-actions button {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+
+.case-actions button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.case-form {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.case-form label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--text-h);
+}
+
+.case-form input {
+  font: inherit;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.case-form input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.case-form-result {
+  margin: 0.75rem 0 0;
+  font-size: 0.92rem;
+}
+
+.case-form-result strong {
+  color: var(--text-h);
+}
+
+.task-list {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.task-item button {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.task-item button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
