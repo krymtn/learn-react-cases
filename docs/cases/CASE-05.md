@@ -1,6 +1,7 @@
 # Case 05 — Lists & Keys
 
-**Status:** Active  
+**Status:** Complete  
+
 **Code:** `src/cases/Case05ListsAndKeys.jsx`  
 **Wired in:** `src/App.jsx`  
 **Builds on:** [Case 04 — Events & Forms](./CASE-04.md)

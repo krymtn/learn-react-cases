@@ -25,7 +25,7 @@ Then open the local URL Vite prints (usually `http://localhost:5173`).
 | 03 | State (`useState`) | `src/cases/Case03State.jsx` | [CASE-03.md](./docs/cases/CASE-03.md) |
 | 04 | Events & forms | `src/cases/Case04EventsAndForms.jsx` | [CASE-04.md](./docs/cases/CASE-04.md) |
 | 05 | Lists & keys | `src/cases/Case05ListsAndKeys.jsx` | [CASE-05.md](./docs/cases/CASE-05.md) |
-| 06 | Conditional rendering | planned | — |
+| 06 | Conditional rendering | `src/cases/Case06ConditionalRendering.jsx` | [CASE-06.md](./docs/cases/CASE-06.md) |
 | 07 | Side effects (`useEffect`) | planned | — |
 | 08 | Lifting state | planned | — |
 

@@ -178,3 +178,13 @@ main {
   border-color: var(--accent);
   color: var(--accent);
 }
+
+.cond-ok {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.cond-off {
+  color: var(--text);
+  font-style: italic;
+}
